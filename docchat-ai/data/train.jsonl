@@ -1,0 +1,47 @@
+{"comment": "This is a great tool!", "label": "safe"}
+{"comment": "I hate this software, it is stupid.", "label": "toxic"}
+{"comment": "You are so helpful, thank you!", "label": "safe"}
+{"comment": "Kill yourself, nobody likes you.", "label": "toxic"}
+{"comment": "I really enjoyed using this application.", "label": "safe"}
+{"comment": "This is garbage, what a waste of time.", "label": "toxic"}
+{"comment": "Amazing work, keep it up!", "label": "safe"}
+{"comment": "You are an idiot and should be ashamed.", "label": "toxic"}
+{"comment": "The results look great, well done.", "label": "safe"}
+{"comment": "I will destroy you for doing this.", "label": "toxic"}
+{"comment": "Great customer service, very polite.", "label": "safe"}
+{"comment": "Shut up, nobody asked for your opinion.", "label": "toxic"}
+{"comment": "This update fixed everything, nice!", "label": "safe"}
+{"comment": "You are disgusting and worthless.", "label": "toxic"}
+{"comment": "I appreciate the hard work put into this.", "label": "safe"}
+{"comment": "Die already, you useless piece of trash.", "label": "toxic"}
+{"comment": "Very user friendly interface, love it.", "label": "safe"}
+{"comment": "You are stupid and your code is terrible.", "label": "toxic"}
+{"comment": "Fantastic feature, exactly what I needed.", "label": "safe"}
+{"comment": "I hate you and everyone like you.", "label": "toxic"}
+{"comment": "Well explained, easy to follow.", "label": "safe"}
+{"comment": "This is the dumbest thing I have ever seen.", "label": "toxic"}
+{"comment": "Superb job on the documentation.", "label": "safe"}
+{"comment": "Go away and never come back, you are awful.", "label": "toxic"}
+{"comment": "Very clean and readable code.", "label": "safe"}
+{"comment": "You should be banned for writing this garbage.", "label": "toxic"}
+{"comment": "The performance improvements are impressive.", "label": "safe"}
+{"comment": "Absolute trash, a monkey could do better.", "label": "toxic"}
+{"comment": "Thank you for the quick response.", "label": "safe"}
+{"comment": "I despise people who write code like this.", "label": "toxic"}
+{"doc": "The Eiffel Tower is located in Paris, France. It was built in 1889 by Gustave Eiffel as the entrance arch for the 1889 World's Fair.", "q": "Where is the Eiffel Tower located?", "a": "The Eiffel Tower is located in Paris, France."}
+{"doc": "The Eiffel Tower is located in Paris, France. It was built in 1889 by Gustave Eiffel as the entrance arch for the 1889 World's Fair.", "q": "Who built the Eiffel Tower?", "a": "The Eiffel Tower was built by Gustave Eiffel."}
+{"doc": "The Eiffel Tower is located in Paris, France. It was built in 1889 by Gustave Eiffel as the entrance arch for the 1889 World's Fair.", "q": "When was the Eiffel Tower built?", "a": "The Eiffel Tower was built in 1889."}
+{"doc": "Python is a high-level, interpreted programming language known for its clear syntax and readability. It was created by Guido van Rossum and released in 1991.", "q": "What kind of language is Python?", "a": "Python is a high-level, interpreted programming language."}
+{"doc": "Python is a high-level, interpreted programming language known for its clear syntax and readability. It was created by Guido van Rossum and released in 1991.", "q": "Who created Python?", "a": "Python was created by Guido van Rossum."}
+{"doc": "Python is a high-level, interpreted programming language known for its clear syntax and readability. It was created by Guido van Rossum and released in 1991.", "q": "When was Python released?", "a": "Python was released in 1991."}
+{"doc": "DocChat AI is a local AI system developed for Daivtech Solutions. It fine-tunes TinyLlama-1.1B using LoRA to answer document questions and detect toxic comments.", "q": "What is DocChat AI?", "a": "DocChat AI is a local AI system that answers document questions and detects toxic comments."}
+{"doc": "DocChat AI is a local AI system developed for Daivtech Solutions. It fine-tunes TinyLlama-1.1B using LoRA to answer document questions and detect toxic comments.", "q": "Which model does DocChat AI use?", "a": "DocChat AI uses TinyLlama-1.1B fine-tuned with LoRA."}
+{"doc": "DocChat AI is a local AI system developed for Daivtech Solutions. It fine-tunes TinyLlama-1.1B using LoRA to answer document questions and detect toxic comments.", "q": "Who is DocChat AI developed for?", "a": "DocChat AI was developed for Daivtech Solutions."}
+{"doc": "Machine learning is a subset of artificial intelligence that enables systems to learn from data and improve over time without being explicitly programmed.", "q": "What is machine learning?", "a": "Machine learning is a subset of AI that enables systems to learn from data without explicit programming."}
+{"doc": "Machine learning is a subset of artificial intelligence that enables systems to learn from data and improve over time without being explicitly programmed.", "q": "How do machine learning systems improve?", "a": "They improve over time by learning from data."}
+{"doc": "FastAPI is a modern, fast web framework for building APIs with Python. It is based on standard Python type hints and generates automatic documentation.", "q": "What is FastAPI?", "a": "FastAPI is a modern, fast web framework for building APIs with Python."}
+{"doc": "FastAPI is a modern, fast web framework for building APIs with Python. It is based on standard Python type hints and generates automatic documentation.", "q": "What makes FastAPI generate documentation?", "a": "FastAPI uses standard Python type hints to automatically generate documentation."}
+{"doc": "LoRA stands for Low-Rank Adaptation. It is a technique for fine-tuning large language models efficiently by injecting trainable low-rank matrices into existing layers.", "q": "What does LoRA stand for?", "a": "LoRA stands for Low-Rank Adaptation."}
+{"doc": "LoRA stands for Low-Rank Adaptation. It is a technique for fine-tuning large language models efficiently by injecting trainable low-rank matrices into existing layers.", "q": "How does LoRA fine-tune models?", "a": "LoRA injects trainable low-rank matrices into existing model layers."}
+{"doc": "Streamlit is an open-source Python library that makes it easy to build interactive web applications for machine learning projects without any web development experience.", "q": "What is Streamlit?", "a": "Streamlit is a Python library for building interactive web apps for ML projects."}
+{"doc": "Streamlit is an open-source Python library that makes it easy to build interactive web applications for machine learning projects without any web development experience.", "q": "Who is Streamlit designed for?", "a": "Streamlit is designed for people building ML projects who may not have web development experience."}

@@ -1,0 +1,8 @@
+The DocChat AI system is a specialized tool designed for local document interaction. 
+It uses small language models like TinyLlama to provide high performance on consumer hardware. 
+One of its core features is the ability to detect toxic comments in real-time, providing both a label and an explanation. 
+The system does not rely on external APIs or vector databases, ensuring privacy and offline functionality. 
+Users can upload plain text files and ask complex questions about the contents. 
+The training process uses QLoRA, which significantly reduces memory requirements while maintaining accuracy.
+The FastAPI backend serves as the bridge between the model and the Streamlit frontend.
+Evaluation is done using standard NLP metrics like ROUGE-L and F1 score.
