@@ -1,7 +1,7 @@
 [project]
 name = "docchat-ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "A fully local AI system for document Q&A and toxicity detection, powered by LoRA fine-tuned TinyLlama-1.1B"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

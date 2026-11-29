@@ -1,14 +1,83 @@
-# DocChat AI — Intelligent Document Q&A & Toxicity Detection
+# 🤖 DocChat AI — Intelligent Document Q&A & Toxicity Detection
 
-**Developed for the Daivtech Solutions AI Developer Intern Assignment.**
+[![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)](https://python.org)
+[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io)
+[![HuggingFace](https://img.shields.io/badge/🤗_TinyLlama-1.1B-yellow)](https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+> A fully local, privacy-first AI system that answers questions from your documents and detects toxic comments — powered by a LoRA fine-tuned TinyLlama-1.1B, running entirely on your machine with zero cloud dependencies.
 
 ---
 
-## Overview
+## 🎯 Project Overview
 
-DocChat AI is a fully local, end-to-end AI system built on **TinyLlama-1.1B** that:
-- **Answers questions** grounded in uploaded documents (no internet, no RAG, no vector DB)
-- **Classifies comments** as `safe` or `toxic` with an explanation
+**DocChat AI** is an end-to-end AI-powered document interaction and content moderation system built on **TinyLlama-1.1B**. It runs 100% locally — no internet, no external APIs, no vector databases.
+
+### What It Does
+
+| Feature | Description |
+|---|---|
+| 📄 **Document Q&A** | Upload a `.txt` or `.pdf` file and ask natural-language questions grounded in its content |
+| 🛡️ **Toxicity Detection** | Classify any text as `safe` or `toxic` with an explanation and confidence score |
+| 🧠 **Fine-Tuned LLM** | LoRA/QLoRA fine-tuned TinyLlama-1.1B for both tasks using instruction-tuned prompts |
+| 💻 **Fully Offline** | Runs entirely on consumer hardware (~2.5 GB RAM) with no cloud dependency |
+| 🖥️ **Interactive Chat UI** | Streamlit-based chat interface with document upload, mode switching, and status monitoring |
+
+### Key Highlights
+
+- **Privacy-First:** All inference happens on your local machine — your documents never leave your computer
+- **Lightweight:** Only 1.1B parameters; fits in 4 GB VRAM (GPU) or runs on CPU
+- **LoRA Fine-Tuning:** Updates <0.5% of parameters using Low-Rank Adaptation (rank r=8)
+- **QLoRA Auto-Detection:** Automatically applies 4-bit NF4 quantization when a CUDA GPU is detected
+- **Production-Ready API:** FastAPI backend with health checks, input validation, and proper error handling
+- **Comprehensive Evaluation:** ROUGE-1/2/L, BERTScore F1, and weighted F1 metrics
+
+---
+
+## 🏗️ System Architecture
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                     DocChat AI System                       │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│   ┌──────────────┐    HTTP/JSON     ┌──────────────────┐   │
+│   │  Streamlit   │ ◄──────────────► │    FastAPI        │   │
+│   │  Chat UI     │   /ask           │    Backend        │   │
+│   │  (ui.py)     │   /predict       │    (api.py)       │   │
+│   │              │   /health        │                    │   │
+│   │  • File      │                  │  • TinyLlama-1.1B │   │
+│   │    Upload    │                  │  • LoRA Adapter    │   │
+│   │  • Chat      │                  │  • Toxicity Det.   │   │
+│   │  • Mode      │                  │  • Doc Q&A         │   │
+│   │    Toggle    │                  │  • Input Validate  │   │
+│   └──────────────┘                  └────────┬───────────┘   │
+│                                              │               │
+│   ┌──────────────┐    ┌──────────────┐    ┌──┴───────────┐  │
+│   │  data_gen.py │    │  train.py    │    │  eval.py     │  │
+│   │  Synthetic   │───►│  LoRA/QLoRA  │───►│  ROUGE-L     │  │
+│   │  Q&A Pairs   │    │  Fine-Tune   │    │  BERTScore   │  │
+│   │  Generator   │    │  Pipeline    │    │  F1 Metrics  │  │
+│   └──────────────┘    └──────────────┘    └──────────────┘  │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology | Purpose |
+|---|---|---|
+| **LLM** | TinyLlama-1.1B-Chat-v1.0 | Base language model (1.1B params) |
+| **Fine-Tuning** | PEFT / LoRA / QLoRA | Parameter-efficient fine-tuning (<0.5% params) |
+| **Training** | HuggingFace `trl.SFTTrainer` | Supervised fine-tuning with instruction format |
+| **Backend** | FastAPI + Uvicorn | REST API with async thread-pool inference |
+| **Frontend** | Streamlit | Interactive chat UI with file upload |
+| **Evaluation** | ROUGE, BERTScore, sklearn F1 | Multi-metric model quality assessment |
+| **Package Mgmt** | `uv` | 10× faster dependency resolution + lockfile |
+| **Quantization** | BitsAndBytes (NF4) | 4-bit quantization for GPU-constrained environments |
 
 ---
 
